@@ -1,0 +1,58 @@
+[size=5][b][color=#2ee88f]Splinter Cell: Blacklist — Modern HUD & Ultrawide Mod[/color][/b][/size]
+
+A native 32-bit C++ mod ([i]version.dll[/i] proxy) built to modernize [b]Tom Clancy's Splinter Cell: Blacklist[/b] ([i]DX11 & DX9[/i]) for 1440p, 4K, and Ultrawide (21:9 / 32:9) monitors — [b]with zero .umd file modifications on disk.[/b]
+
+[line]
+
+[size=4][b][color=#73e0f2]Key Features[/color][/b][/size]
+[list]
+[*][b]Native Ultrawide Support (21:9 / 32:9):[/b] Removes 3D/2D letterbox & pillarbox bars (including Pause and SMI menus), expands Scaleform culling bounds, fixes Bink fullscreen movies, and aligns mouse & reticle coordinates.
+[*][b]Smooth Gameplay FOV Control (0.75x – 1.40x):[/b] Tangent-space Hor+ FOV multiplier that stays smooth during cover swaps, crouching, sprinting, and aiming.
+[*][b]Granular HUD Position & Size Control:[/b]
+  [list]
+  [*][b]HUD Anchoring:[/b] Switch live between [i]16:9 Mode (Centered)[/i], [i]21:9 / Native Mode (Screen Edges)[/i], or [i]Custom Safe Zone Aspect[/i].
+  [*][b]Independent Scaling (50%–150%):[/b] Global HUD Scale, Radar / Minimap, Gadgets / Weapons / Ammo, Hostiles & Objectives, 3D World Interaction Icons, and Menus / Texts / Notifications.
+  [/list]
+[*][b]Independent Subtitles & Anti-Aliased 4K Fonts:[/b]
+  [list]
+  [*]Separate [b]Subtitle Size (50%–200%)[/b] and [b]Vertical Margin (-250 px to +100 px)[/b] preserving 100% of accents and Asian/Cyrillic characters across all languages.
+  [*]Upgrades Scaleform's glyph cache to 4K subpixel anti-aliased rendering with EdgeAA for sharp, smooth text.
+  [/list]
+[*][b]HD Solid-Filled Reticles (Target Color Shift):[/b]
+  [*]Switch live between [b]Minimalist Filled (HD)[/b], [b]Circle Crosshair (HD)[/b], [b]Center Dot Only (HD)[/b], or [b]Original (720p)[/b], with separate size scaling (25%–150%). Reticles dynamically turn red over enemies and green over allies, while preventing the menu cursor from leaking when aiming.
+[*][b]Modern HD Controller Prompts (VRAM Hot-Swap):[/b]
+  [*]Crisp 64x64 outline-style HD icons with instant hot-swap between [b]Auto-Detect[/b] (DualSense/DualShock HID vs XInput), [b]Xbox Series X|S[/b], [b]PlayStation 5 DualSense[/b], and [b]Original (Xbox 360)[/b].
+[*][b]Single-Page Categorized Menu ([HOME] Key) in 16 Languages:[/b]
+  [*]All options on a single clean scrollable page separated by category, with a detailed explanation beneath every option.
+  [*]Auto-detects your game's language + includes a manual selector for: [i]Português (Brasil), English, Deutsch, Français, Italiano, Español (España), 繁體中文, Русский, 日本語, Polski, Dansk, Nederlands, Norsk, Svenska, Magyar, Čeština[/i].
+[*][b]Safe & Compatible:[/b] Uses [i]version.dll[/i] (no conflict with ReShade, DXVK, Special K, or FusionFix).
+[/list]
+
+[line]
+
+[size=4][b][color=#73e0f2]Installation[/color][/b][/size]
+[list=1]
+[*]Download the archive and extract [i]version.dll[/i], [i]BlacklistModernHUD.ini[/i], and the [i]BlacklistModernHUD[/i] folder into your game's [b]src\SYSTEM\[/b] folder (next to [i]Blacklist_DX11_game.exe[/i] / [i]Blacklist_game.exe[/i]).
+[*]Launch the game normally.
+[*]Press [b][HOME][/b] anytime in-game to open the settings overlay. All changes save automatically to [i]BlacklistModernHUD.ini[/i].
+[/list]
+
+[b]Uninstallation:[/b] Delete or rename [i]version.dll[/i] (or run [i]uninstall_mod.bat[/i]). Original game archives are never touched.
+
+[line]
+
+[size=4][b][color=#73e0f2]Recommended Screenshots & Captions (docs/screenshots/)[/color][/b][/size]
+[list=1]
+[*][b]01_ultrawide_hud_overview.jpg[/b] — Native 21:9 Ultrawide (3440x1440) with HUD anchored to screen corners and crisp HD subtitles.
+[*][b]02_ps5_dualsense_icons.jpg[/b] — PlayStation 5 DualSense HD button prompts swapped live in VRAM.
+[*][b]03_reticle_circle_crosshair.jpg[/b] — New HD Circle Crosshair reticle (solid high-visibility vector).
+[*][b]04_reticle_minimalist_filled.jpg[/b] — New HD Minimalist Filled reticle.
+[*][b]05_reticle_center_dot.jpg[/b] — New HD Center Dot reticle.
+[*][b]06_fov_comparison_075x.jpg[/b] — Gameplay FOV control at 0.75x.
+[*][b]07_fov_comparison_140x.jpg[/b] — Gameplay FOV control at 1.40x.
+[*][b]08_hud_scale_50pct.jpg[/b] — Granular HUD scaling at 50%.
+[*][b]09_hud_scale_150pct.jpg[/b] — Granular HUD scaling at 150%.
+[*][b]10_hud_anchoring_centered.jpg[/b] — Custom / 16:9 Centered HUD anchoring on an Ultrawide monitor.
+[*][b]11_subtitles_200pct.jpg[/b] — Independent Subtitle Size at 200% with smooth anti-aliased 4K font rendering.
+[*][b]12_subtitles_50pct_xbox.jpg[/b] — Independent Subtitle Size at 50% with Xbox Series X|S HD prompts.
+[/list]

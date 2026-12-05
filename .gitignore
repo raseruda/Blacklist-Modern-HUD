@@ -1,0 +1,8 @@
+build/
+release/*.zip
+*.log
+*.pdb
+*.ilk
+.vs/
+.vscode/
+__pycache__/
